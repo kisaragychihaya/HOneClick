@@ -9,7 +9,7 @@ c63e4d87b2db4c1f86e0da919be744bc06172f01e0977867105c1f9fe32148f7  assets/cve9826
 2d39eec056f5893c794fb7fe96cb4dc237418d961e2d83ee5f54b456aa99b36e  assets/ko_patch
 ddb5fa4ab100f49e24248423983a7875b34ffa0d3efc649a76ee5e38271e0d4f  assets/ksu_grant
 20eb77f225b91c344c1d8d7e99f029f570fe649b1c74bc59f9c0f31b91858271  assets/ksu_grant.sh
-4f7d5fd65631915ea579ff406bd9cbe58217f2c91dac6527f5b2f28ad4508171  assets/ksud
+08f891d2a58e530458d9ee0554734a351449a9b9b5929fe30287fc728b133bc4  assets/ksud
 58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd  assets/licenses/Apache-2.0.txt
 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986  assets/licenses/GPL-3.0.txt
 15f6840970a97ceb9d0876dc8061a3934a6585001f3853a8366b9481f0a1b20d  assets/root_stage.sh
@@ -77,8 +77,8 @@ b1a5d46f1eff3f6d996db0c3b3beb586a58f2437fc0796039d8f144292a506d2  src/sukisu/ass
 33f722378dcdefcb6b94f39cdc096a2e45442cf9cb6bd844a49c58ef67f54639  src/kernelsu/assets/syms/MLM-125.txt
 9b89bfc4cdbd851fcc0381b5be122ee6dfbb3640d1db14569f4479fcfe811ce7  src/sukisu/assets/lkm/MLM-125.ko
 a5e7ce45afebbefafb836bfa300a14a52a8c48414f981b9318b754c4515fbdde  src/sukisu/assets/syms/MLM-125.txt
-fc3827ea54cc4393451a9509ef79b37fddff4649c4a5ae849277c14691679dc6  src/kernelsu/assets/lkm/AAP-125.ko
-5d60e3d8e2c2f5262d1e19599070c0b20e82970196ce5ca70d46cee37dff229c  src/kernelsu/assets/syms/AAP-125.txt
+67a84a4556194f695ab39b22d7fd6973f37bd78dd4c125dffb83bfd466368903  src/kernelsu/assets/lkm/AAP-125.ko
+6957682b3393f316c9f244dbd3d0c9996c753ed00b5f6d35c81bd0ebc60bdfe4  src/kernelsu/assets/syms/AAP-125.txt
 669eca7dad156c407ccb6c85a58bf1d6e05e409e7c4db119cace9b0e4b0c906f  src/sukisu/assets/lkm/AAP-125.ko
 06b0697ef9b515cf29425b7ace5902d32d3325ea76f0a9c69edb7f3217e1c550  src/sukisu/assets/syms/AAP-125.txt
 1340144725d214bb2a020b6355b0020fbc5cc73968b166f2d121ea2a59f4e1dd  src/kernelsu/assets/lkm/BRM-125.ko
@@ -148,13 +148,13 @@ a747ef517d961fb1b09cc73d399a9068da6d29641d6d1af5929717d1eceb512d  src/multi/asse
 e7cfbf0ee25fb0832f79aac406a0fc5d0e4a0328347f5976c51ca233bdf8e482  src/multi/assets/managers/finasu/syms/ROD2-125.txt
 d03d2d772e9eae24c38c6e1ef2ca83315427ccf04b2a9b637e6e84072495eaf8  src/multi/assets/managers/finasu/syms/ROL-125.txt
 9bdda51f9c2969f9e3a7c1ecb4453747519e9f5876e9015c7524c06d1561473e  src/multi/assets/managers/finasu/syms/VKJ-125.txt
-4f7d5fd65631915ea579ff406bd9cbe58217f2c91dac6527f5b2f28ad4508171  src/multi/assets/managers/kernelsu/ksud
+08f891d2a58e530458d9ee0554734a351449a9b9b5929fe30287fc728b133bc4  src/multi/assets/managers/kernelsu/ksud
 86ed32a0946490736850d0c5d7a703c6e5bfde541e82864ed892b31e2b590563  src/multi/assets/managers/kernelsu/legacy/109.ko
 f8dd188f3feb05998f145286c4093da2aaa944fca2cb226db561b1b784761f1e  src/multi/assets/managers/kernelsu/legacy/115.ko
 26433548545462371dc73ade02b7c99d4f3647f821c9eef9aee66774cdab5a84  src/multi/assets/managers/kernelsu/legacy/117.ko
 20c62afc0228d88a83d787eb050ac3cf04b9ea70d5d71c3b22c889f069a3b8f6  src/multi/assets/managers/kernelsu/legacy/ko_syms-117.txt
 b8937dbdb9c746cce2c00a2313df3a825e9362ef22c327cdefcdb17b1fc1c004  src/multi/assets/managers/kernelsu/lkm/AAK-125.ko
-fc3827ea54cc4393451a9509ef79b37fddff4649c4a5ae849277c14691679dc6  src/multi/assets/managers/kernelsu/lkm/AAP-125.ko
+67a84a4556194f695ab39b22d7fd6973f37bd78dd4c125dffb83bfd466368903  src/multi/assets/managers/kernelsu/lkm/AAP-125.ko
 1340144725d214bb2a020b6355b0020fbc5cc73968b166f2d121ea2a59f4e1dd  src/multi/assets/managers/kernelsu/lkm/BRM-125.ko
 06ad470cb1640cfa56abd20975e25fea7780b59199479530c2a075615300a293  src/multi/assets/managers/kernelsu/lkm/BRS-125.ko
 cfd9a5421c81deeb1f5751553cb93687941002774682f6ff5b62bb79a08ed586  src/multi/assets/managers/kernelsu/lkm/BVL-125.ko
@@ -170,7 +170,7 @@ b22f406c95c31861d8b03d62a2c1cdd03a66a8fb1a076b617f582a7e03d7e0b8  src/multi/asse
 d807950799c1738556d0f567c7e7057b7f382b3dfb82000c9b5fb321efdc1314  src/multi/assets/managers/kernelsu/lkm/VKJ-125.ko
 6ec8cf9be90b88328e9298702b43be42c1d12f8843c34dddf8de6bee38115790  src/multi/assets/managers/kernelsu/manager.apk
 b63a34cb984e1d04782922eb2a09b2f8d453803811713ff60650df25ab3f44e5  src/multi/assets/managers/kernelsu/syms/AAK-125.txt
-5d60e3d8e2c2f5262d1e19599070c0b20e82970196ce5ca70d46cee37dff229c  src/multi/assets/managers/kernelsu/syms/AAP-125.txt
+6957682b3393f316c9f244dbd3d0c9996c753ed00b5f6d35c81bd0ebc60bdfe4  src/multi/assets/managers/kernelsu/syms/AAP-125.txt
 5298606148d58b21f42a59dcb4c50c278968a163a8c76ae12a47da1d68f27a80  src/multi/assets/managers/kernelsu/syms/BRM-125.txt
 f3cecee115526444de9df19a5fb572a6a723130fbda46bd20437690920ad3d8c  src/multi/assets/managers/kernelsu/syms/BRS-125.txt
 a747ef517d961fb1b09cc73d399a9068da6d29641d6d1af5929717d1eceb512d  src/multi/assets/managers/kernelsu/syms/BVL-125.txt

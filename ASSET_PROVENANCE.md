@@ -6,11 +6,12 @@ This file records the known origin and redistribution status of embedded binarie
 |---|---|---|---|
 | `src/kernelsu/assets/KernelSUManager.apk` | KernelSU `v3.3.1`, version code `32680` | Upstream GPL-3.0; exact artifact provenance still requires verification | Blocked pending corresponding-source and signature review |
 | `assets/ShizukuManager.apk` | Shizuku `13.6.0.r1086.2650830c` | Apache-2.0 | Verify official artifact signature before public redistribution |
-| `assets/ksud` | KernelSU `v3.3.1` userspace | GPL-3.0 | Provide corresponding source/build information |
+| `assets/ksud` | KernelSU `v3.3.2` userspace (extracted from official `KernelSU_v3.3.2_32767-release.apk` `lib/arm64-v8a/libksud.so`) | GPL-3.0 | Provide corresponding source/build information |
 | `src/kernelsu/assets/ksu-template.ko` | 109 Honor KernelSU LKM with the reproducible bootstrap-credential patch in `patches/patch_ksu_bootstrap_creds_v331.py`; input/output checksums and source equivalent are documented in `docs/SU_ACCESS_FIX.md` | Module metadata declares `GPL`; full matching module source is still not in this tree | Existing release blocker remains |
 | `src/kernelsu/assets/ksu-template-115.ko` | `ksu-template.ko` with 115 vermagic | Module metadata declares `GPL`; matching source not in this tree | Release blocker |
 | `src/kernelsu/assets/ksu-template-117.ko` | `ksu-template.ko` with 117 vermagic | Module metadata declares `GPL`; matching source not in this tree | Release blocker |
 | `src/kernelsu/assets/ko_syms-117.txt` | Filtered 117 kernel symbol subset for `ko_patch` + KernelSU LKM | Derived from 117 Honor firmware kernel symbol data | Release blocker |
+| `src/kernelsu/assets/lkm/AAP-125.ko`, `src/kernelsu/assets/syms/AAP-125.txt` | Official KernelSU `v3.3.2` `lkm-aarch64-android16-6.12_kernelsu.ko` with BKQ-125 (`6.12.81-android16-6-g890797cbdad4-abogki586174351-4k`) vermagic via `scripts/patch-kernel-module.py`; all 242 undefined symbols resolved from `ogki586174351` kallsyms | Module metadata declares `GPL`; matching upstream source at `tiann/KernelSU` tag `v3.3.2` | kernelsu / multi flavors |
 | `libs/shizuku-*.jar` | Shizuku client libraries | Apache-2.0 | Include notice and license |
 | `assets/syms.txt` | Derived from 109 Honor firmware kernel symbol data | No redistribution license established | Release blocker |
 | `assets/syms-115.txt` | Derived from 115 Honor firmware kernel symbol data | No redistribution license established | Release blocker |

@@ -875,7 +875,8 @@ public final class MainActivity extends ComponentActivity implements UiActions {
 
     private String initializeKernelSU() throws Exception {
             shell("cp " + WORK + "/root_stage.sh /data/local/tmp/root_stage.sh"
-                    + " && chmod 755 /data/local/tmp/root_stage.sh");
+                    + " && chmod 755 /data/local/tmp/root_stage.sh"
+                    + " && chmod 777 " + WORK);
             String grant = shell("cd " + WORK + " && ./ksu_grant");
             if (!grant.contains("grant_root_rc=0") || !grant.contains("ROOT_STAGE_OK"))
                 throw new IllegalStateException(manager.getDisplayName() + " root fd 初始化失败");
