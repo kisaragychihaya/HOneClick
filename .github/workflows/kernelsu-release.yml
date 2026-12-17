@@ -26,16 +26,12 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew assembleKernelsuRelease --no-daemon
-      - name: Sign APK with generated key
+      - name: Sign APK with repo keystore
         run: |
           BT="$ANDROID_HOME/build-tools/37.0.0"
-          keytool -genkeypair -v -keystore "$RUNNER_TEMP/release.keystore" \
-            -storepass android -keypass android -alias key \
-            -keyalg RSA -keysize 2048 -validity 10000 \
-            -dname "CN=HOneClick Local"
           IN=$(ls build/outputs/apk/kernelsu/release/*.apk | grep -v aligned | head -n 1)
           "$BT/zipalign" -p -f 4 "$IN" "$RUNNER_TEMP/aligned.apk"
-          "$BT/apksigner" sign --ks "$RUNNER_TEMP/release.keystore" \
+          "$BT/apksigner" sign --ks keystore/release.keystore \
             --ks-pass pass:android --key-pass pass:android \
             --out build/outputs/apk/kernelsu/release/HOneClick-kernelsu-release.apk \
             "$RUNNER_TEMP/aligned.apk"
